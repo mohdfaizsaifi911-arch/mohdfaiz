@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int main() {
+    while(1){
     char name[50], roll[20], branch[20];
     int semester;
 
@@ -24,6 +25,9 @@ int main() {
     printf(" Branch   : %s\n", branch);
     printf(" Semester : %d\n", semester);
     printf("==============================\n");
+    }
+
+    
 
     return 0;
 }
